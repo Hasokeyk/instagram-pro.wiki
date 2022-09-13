@@ -1,0 +1,1 @@
+The purpose of creating the library is to automate Instagram operations.
