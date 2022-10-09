@@ -29,3 +29,20 @@ $instagram->user->send_inbox_link('hasokeyk','Hi! I like instagram-pro lib',3);
 ```php
 $instagram->user->send_inbox_story('hasokeyk',123456789);
 ```
+
+## Send Photo Message
+1. Param : Username
+2. Param : Media Full Path
+
+```php
+$image_file_path = (__DIR__).'/instagram.jpg';
+$instagram->user->send_inbox_photo('hasokeyk',$image_file_path);
+```
+
+## Send Message With Post
+1. Param : Username
+2. Param : Media ID
+
+```php
+$instagram->user->send_inbox_post('hasokeyk',123456789);
+```
