@@ -13,6 +13,12 @@ $instagram->user->get_inbox_threads();
 $instagram->user->get_inbox_user_thread('hasokeyk',false);
 ```
 
+## Get Pending Messages
+
+```php
+$instagram->user->get_my_pending_inbox();
+```
+
 ## Send Normal Message And Style Message
 
 1. Param : Username
