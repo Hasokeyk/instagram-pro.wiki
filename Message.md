@@ -1,3 +1,18 @@
+## Get All Messages
+
+```php
+$instagram->user->get_inbox_threads();
+```
+
+## Get Messages With User
+
+1. Param : Username
+2. Param : Group Message (Default : False)
+
+```php
+$instagram->user->get_inbox_user_thread('hasokeyk',false);
+```
+
 ## Send Normal Message And Style Message
 
 1. Param : Username
