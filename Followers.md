@@ -1,11 +1,11 @@
 **After a successful login**
 
-## Get my followers
+## Get My Followers
 ```php
 $instagram->user->get_my_followers();
 ```
 
-## Get other user followers
+## Get Other User Followers
 
 1. Param : Username
 
@@ -13,10 +13,10 @@ $instagram->user->get_my_followers();
 $instagram->user->get_user_followers('hasokeyk');
 ```
 
-## Unfollow
+## Unfollow Me
 
 1. Param : Username
 
 ```php
-$instagram->user->unfollow('hasokeyk');
+$instagram->user->unfollow_me('hasokeyk');
 ```
