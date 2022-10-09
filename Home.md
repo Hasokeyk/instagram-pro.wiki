@@ -1,1 +1,1 @@
-Welcome to the instagram-pro wiki!
+All functions to be used work when a successful login is made.
