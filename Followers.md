@@ -5,10 +5,18 @@
 $instagram->user->get_my_followers();
 ```
 
-## Unfollow me
+## Get other user followers
 
 1. Param : Username
 
 ```php
-$instagram->user->unfollow_me('hasokeyk');
+$instagram->user->get_user_followers('hasokeyk');
+```
+
+## Unfollow
+
+1. Param : Username
+
+```php
+$instagram->user->unfollow('hasokeyk');
 ```
