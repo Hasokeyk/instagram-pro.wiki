@@ -36,7 +36,7 @@
         $nonce_code      = trim($_REQUEST['nonce_code']);
         $challenge_login = $instagram->login->challenge_verify_code($code, $user_id, $nonce_code);
         if($challenge_login === true){
-            //            header("Refresh: 1; url=/");
+            header("Refresh: 1; url=/");
         }
         else{
             print_r($challenge_login);
